@@ -12,7 +12,6 @@ use Illuminate\Http\Response;
 use Illuminate\Mail\Attachment;
 use Illuminate\Support\Facades\Storage;
 use Illuminate\Support\Traits\Conditionable;
-use Illuminate\Support\Traits\Dumpable;
 use Illuminate\Support\Traits\Macroable;
 use SensitiveParameter;
 use Spatie\LaravelPdf\Caching\PdfCache;
@@ -32,7 +31,6 @@ use Spatie\TemporaryDirectory\TemporaryDirectory;
 class PdfBuilder implements Attachable, Responsable
 {
     use Conditionable;
-    use Dumpable;
     use Macroable;
 
     public string $viewName = '';
